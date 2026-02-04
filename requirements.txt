@@ -1,0 +1,5 @@
+pandas==2.2.0
+openai==1.12.0
+python-dotenv==1.0.1
+# httpx>=0.28 removeu o parâmetro 'proxies' do Client; openai ainda o usa internamente
+httpx<0.28

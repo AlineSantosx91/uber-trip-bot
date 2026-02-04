@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uber-trip-bot"
+version = "0.1.0"
+description = "Bot de análise de viagens do Uber em linguagem natural"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pandas",
+    "openai",
+    "python-dotenv",
+    "httpx<0.28",  # openai passa 'proxies' ao httpx.Client; removido em httpx 0.28+
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uber_trip_bot*"]
